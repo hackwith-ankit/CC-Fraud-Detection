@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Dataset and large files
+creditcard.csv
+
+# OS files
+.DS_Store
+Thumbs.db
